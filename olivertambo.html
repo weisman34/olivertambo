@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oliver Tambo Odhiambo — From Kawabwai to the World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#eae6da;
+    --ink-dim:#a9a597;
+    --night:#141c2b;
+    --night-2:#0f1521;
+    --page:#efe7d3;
+    --page-2:#e4dabf;
+    --page-ink:#1f2417;
+    --road:#c9832f;
+    --road-2:#e4a854;
+    --water:#3f7d6b;
+    --water-2:#5a9c88;
+    --line:rgba(234,230,218,0.14);
+    --radius:2px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--night);
+    color:var(--ink);
+    font-family:'Space Grotesk', sans-serif;
+    line-height:1.6;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    margin:0;
+  }
+  a{color:var(--road-2);}
+  .wrap{max-width:920px;margin:0 auto;padding:0 28px;}
+  ::selection{background:var(--road);color:var(--night);}
+
+  /* Focus visibility */
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
+    outline:2px solid var(--road-2); outline-offset:3px;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+  }
+
+  /* NAV */
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(20,28,43,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:920px;margin:0 auto;padding:14px 28px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .nav-mark{font-family:'Fraunces',serif;font-weight:700;font-size:18px;color:var(--road-2);white-space:nowrap;}
+  .nav-links{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;}
+  .nav-links::-webkit-scrollbar{display:none;}
+  .nav-links a{
+    font-size:13px;text-transform:uppercase;letter-spacing:0.08em;
+    color:var(--ink-dim);text-decoration:none;white-space:nowrap;
+    padding:4px 2px;border-bottom:2px solid transparent;
+  }
+  .nav-links a:hover{color:var(--ink);border-color:var(--road);}
+
+  /* HERO */
+  header.hero{
+    padding:90px 0 60px;position:relative;overflow:hidden;
+  }
+  .eyebrow{
+    color:var(--road-2);font-size:13px;letter-spacing:0.18em;text-transform:uppercase;
+    margin-bottom:18px;
+  }
+  header.hero h1{
+    font-size:clamp(38px,7vw,68px);line-height:1.02;color:var(--ink);
+  }
+  header.hero h1 em{color:var(--road-2);font-style:normal;}
+  .hero-sub{
+    max-width:560px;color:var(--ink-dim);font-size:17px;margin-top:20px;
+  }
+  .hero-meta{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap;}
+  .hero-meta div{font-size:13px;color:var(--ink-dim);}
+  .hero-meta strong{display:block;color:var(--ink);font-family:'Fraunces',serif;font-size:15px;font-weight:600;}
+
+  /* ROUTE MAP — signature element */
+  .route-wrap{margin-top:56px;}
+  .route-caption{font-size:12px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;}
+  svg.route{width:100%;height:auto;display:block;}
+  .route-path{
+    fill:none;stroke:var(--road);stroke-width:2;stroke-dasharray:6 4;
+  }
+  .route-stop circle{fill:var(--night);stroke:var(--road-2);stroke-width:2.5;}
+  .route-stop text{fill:var(--ink);font-family:'Space Grotesk',sans-serif;font-size:11px;}
+  .route-stop .yr{fill:var(--ink-dim);font-size:9.5px;}
+
+  /* SECTION shell */
+  section{padding:78px 0;border-top:1px solid var(--line);}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:34px;}
+  .sec-num{font-family:'Fraunces',serif;color:var(--road);font-size:14px;}
+  .sec-head h2{font-size:clamp(26px,4vw,36px);color:var(--ink);}
+  .sec-kicker{color:var(--ink-dim);max-width:600px;margin:-18px 0 34px;font-size:15px;}
+
+  /* CHAPTERS as pages */
+  .chapter{
+    background:var(--page);color:var(--page-ink);
+    border-radius:var(--radius);
+    padding:34px 36px;margin-bottom:22px;
+    box-shadow:0 18px 40px -20px rgba(0,0,0,0.5);
+    position:relative;
+  }
+  .chapter::before{
+    content:attr(data-ch);
+    position:absolute;top:-14px;left:36px;
+    background:var(--road);color:var(--night);
+    font-family:'Fraunces',serif;font-weight:700;font-size:12px;
+    padding:5px 12px;letter-spacing:0.06em;text-transform:uppercase;
+  }
+  .chapter h3{font-size:22px;margin-bottom:6px;color:var(--page-ink);}
+  .chapter .loc{color:var(--water);font-size:12.5px;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:14px;font-weight:600;}
+  .chapter p{margin:0 0 12px;font-size:15px;}
+  .chapter p:last-child{margin-bottom:0;}
+  .chapter details{margin-top:10px;}
+  .chapter summary{cursor:pointer;font-size:13px;color:var(--water);font-weight:600;}
+  .chapter .more{margin-top:10px;font-size:14.5px;}
+
+  /* FAMILY TREE */
+  .tree{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+  @media (max-width:640px){.tree{grid-template-columns:1fr;}}
+  .branch{background:var(--night-2);border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+  .branch h3{font-size:14px;color:var(--road-2);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:14px;}
+  .branch ul{list-style:none;margin:0;padding:0;}
+  .branch li{padding:8px 0;border-top:1px solid var(--line);font-size:14.5px;}
+  .branch li:first-child{border-top:none;}
+  .branch li .tag{display:block;font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:0.06em;}
+  .branch.me{grid-column:1/-1;background:linear-gradient(135deg,rgba(201,131,47,0.14),rgba(63,125,107,0.1));border-color:var(--road);}
+  .branch.me ul{display:flex;flex-wrap:wrap;gap:10px;}
+  .branch.me li{border:1px solid var(--line);border-radius:20px;padding:8px 16px;flex:0 0 auto;}
+  .branch.me li.self{border-color:var(--road-2);color:var(--road-2);font-weight:600;}
+
+  /* GOALS / TRACKER */
+  .goal-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  @media (max-width:700px){.goal-groups{grid-template-columns:1fr;}}
+  .goal-card{background:var(--night-2);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;}
+  .goal-card h3{font-size:14px;color:var(--road-2);margin-bottom:4px;}
+  .goal-progress-label{font-size:12px;color:var(--ink-dim);margin-bottom:12px;}
+  .bar{height:5px;background:rgba(255,255,255,0.08);border-radius:3px;overflow:hidden;margin-bottom:14px;}
+  .bar-fill{height:100%;background:linear-gradient(90deg,var(--road),var(--water));width:0%;transition:width .4s ease;}
+  .goal-card label{
+    display:flex;align-items:center;gap:10px;font-size:14px;
+    padding:6px 0;cursor:pointer;color:var(--ink);
+  }
+  .goal-card input[type=checkbox]{
+    appearance:none;width:16px;height:16px;border:1.5px solid var(--ink-dim);
+    border-radius:3px;flex:0 0 auto;position:relative;cursor:pointer;
+  }
+  .goal-card input[type=checkbox]:checked{background:var(--road);border-color:var(--road);}
+  .goal-card input[type=checkbox]:checked::after{
+    content:"✓";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    font-size:11px;color:var(--night);
+  }
+  .goal-card label.done span{color:var(--ink-dim);text-decoration:line-through;}
+
+  /* JOURNAL */
+  .journal-form{display:grid;gap:10px;margin-bottom:28px;}
+  .journal-form input, .journal-form textarea{
+    background:var(--night-2);border:1px solid var(--line);color:var(--ink);
+    padding:12px 14px;border-radius:var(--radius);font-family:inherit;font-size:14px;
+  }
+  .journal-form textarea{min-height:100px;resize:vertical;}
+  .journal-form button{
+    justify-self:start;background:var(--road);color:var(--night);border:none;
+    padding:11px 22px;font-weight:600;border-radius:var(--radius);cursor:pointer;
+    font-family:'Space Grotesk',sans-serif;font-size:13.5px;letter-spacing:0.02em;
+  }
+  .journal-form button:hover{background:var(--road-2);}
+  #journal-status{font-size:12px;color:var(--ink-dim);}
+  .entry{
+    border-left:2px solid var(--road);padding:4px 0 4px 18px;margin-bottom:20px;
+  }
+  .entry .date{font-size:11.5px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:0.06em;}
+  .entry h4{font-family:'Fraunces',serif;font-size:17px;margin:4px 0 6px;}
+  .entry p{margin:0;font-size:14.5px;color:var(--ink);white-space:pre-wrap;}
+  .entry button{background:none;border:none;color:var(--ink-dim);font-size:11px;cursor:pointer;margin-top:8px;text-decoration:underline;padding:0;}
+  #empty-journal{color:var(--ink-dim);font-size:14px;font-style:italic;}
+
+  /* VISION BOARD */
+  .vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
+  .vision-card{
+    background:var(--night-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;transition:transform .25s ease, border-color .25s ease;
+  }
+  .vision-card:hover{transform:translateY(-4px);border-color:var(--road);}
+  .vision-card .ic{font-size:22px;margin-bottom:10px;}
+  .vision-card h3{font-size:16px;margin-bottom:8px;color:var(--road-2);}
+  .vision-card p{font-size:13.5px;color:var(--ink-dim);margin:0;}
+
+  /* MANTRAS */
+  .mantras{display:flex;flex-direction:column;gap:0;}
+  .mantra{
+    padding:22px 0;border-top:1px solid var(--line);font-family:'Fraunces',serif;
+    font-size:clamp(18px,2.6vw,24px);color:var(--ink);
+  }
+  .mantra:last-child{border-bottom:1px solid var(--line);}
+  .mantra span{color:var(--road-2);}
+
+  footer{padding:50px 0 70px;text-align:center;color:var(--ink-dim);font-size:13px;}
+  footer strong{color:var(--road-2);}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-mark">O.T.O.</div>
+    <div class="nav-links">
+      <a href="#chapters">Chapters</a>
+      <a href="#family">Family</a>
+      <a href="#goals">Goals</a>
+      <a href="#journal">Journal</a>
+      <a href="#vision">Vision</a>
+      <a href="#mantras">Mantras</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">A life, still being written</div>
+    <h1>Oliver Tambo Odhiambo<br>from <em>Kawabwai</em> to the world.</h1>
+    <p class="hero-sub">Form 3 student at St. Aloysius Gonzaga, Nairobi — future doctor, builder, and storyteller. This is the map of how I got here, and the road ahead.</p>
+    <div class="hero-meta">
+      <div><strong>Nairobi, Kenya</strong>Current residence</div>
+      <div><strong>St. Aloysius Gonzaga</strong>Form 3 → Form 4</div>
+      <div><strong>KCSE 2026</strong>Next milestone</div>
+      <div><strong>Medicine + Tech</strong>Career direction</div>
+    </div>
+
+    <div class="route-wrap">
+      <div class="route-caption">The route so far</div>
+      <svg class="route" viewBox="0 0 860 130" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Route from Nairobi to Rongo, Apuoche, and back to Nairobi">
+        <path class="route-path" d="M30,70 C130,20 190,120 280,70 C370,20 430,110 520,60 C600,18 660,95 730,55 C770,32 800,60 830,45"/>
+        <g class="route-stop"><circle cx="30" cy="70" r="6"/><text x="30" y="96" text-anchor="middle">Nairobi</text><text class="yr" x="30" y="110" text-anchor="middle">born 2007</text></g>
+        <g class="route-stop"><circle cx="280" cy="70" r="6"/><text x="280" y="96" text-anchor="middle">Rongo, Migori</text><text class="yr" x="280" y="110" text-anchor="middle">Class 1</text></g>
+        <g class="route-stop"><circle cx="520" cy="60" r="6"/><text x="520" y="34" text-anchor="middle">Apuoche, Homa Bay</text><text class="yr" x="520" y="20" text-anchor="middle">Class 3–5</text></g>
+        <g class="route-stop"><circle cx="730" cy="55" r="6"/><text x="730" y="30" text-anchor="middle">Nairobi</text><text class="yr" x="730" y="16" text-anchor="middle">rebirth, 2019</text></g>
+        <g class="route-stop"><circle cx="830" cy="45" r="7" style="fill:var(--road-2);stroke:var(--night)"/><text x="820" y="80" text-anchor="end" style="font-weight:600">St. Aloysius →</text></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section id="chapters">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2>The Chapters</h2></div>
+    <p class="sec-kicker">Six chapters of the story so far — expand any one to read more.</p>
+
+    <article class="chapter" data-ch="Chapter One">
+      <h3>The Beginning</h3>
+      <div class="loc">Nairobi · 15 August 2007</div>
+      <p>Born in Nairobi, but rooted in Homa Bay County, Ndhiwa Sub-County, Kawabwai Location — where the family's history lives. Firstborn of a large, blended family: responsibility arrived before I understood the word.</p>
+      <details>
+        <summary>Read the full chapter</summary>
+        <div class="more">
+          <p>My father, Jared Odhiambo Adhinga, was raised by Joseph and Mary. My mother, Caroline Adhiambo, carried her own journey I'd learn about over the years. After me came my siblings — Ashley Mary, Asha Akinyi, Brian Otieno, and Novel Austine. My father's second family with Mildred Adhiambo brought Sheryl Mercy, Valary Blessing, and Griffin Morgan — a network of connections that shaped my early understanding of family and the different forms love can take.</p>
+        </div>
+      </details>
+    </article>
+
+    <article class="chapter" data-ch="Chapter Two">
+      <h3>Childhood Rising</h3>
+      <div class="loc">Nairobi · Migori · Homa Bay</div>
+      <p>Baby class through pre-unit in Nairobi, then Class 1 in Rongo, Migori — a slower, quieter world that taught adaptability. Back to Nairobi for Class 2, then to Apuoche Primary in Homa Bay for Class 3–5 (2016–2018), where rural life taught humility and patience.</p>
+      <details>
+        <summary>Read the full chapter</summary>
+        <div class="more">
+          <p>In 2018, during Class 5, I underwent circumcision — a cultural rite of passage marking a transition toward manhood. In 2019 I returned to Nairobi and repeated Class 5 at KAG Education Centre (Annos' Africa) — not a setback, but a rebirth that built stronger academic foundations. Class 6–8 followed at Goodlife Education Centre in Ayany Estate, where I discovered the subjects I loved and the friendships that shaped me. KCPE was completed at Ayany Primary School.</p>
+        </div>
+      </details>
+    </article>
+
+    <article class="chapter" data-ch="Chapter Three">
+      <h3>Secondary School Life</h3>
+      <div class="loc">St. Aloysius Gonzaga · Form 1–4</div>
+      <p>Day scholar at St. Aloysius Gonzaga Secondary School, sponsored by John and Paula Murphy. This is where the sciences, a passion for medicine, and a love of data and technology all took shape — alongside a growing interest in creating motivational content.</p>
+      <details>
+        <summary>Read the full chapter</summary>
+        <div class="more"><p>Form 1 through Form 3, and now preparing for Form 4 — growth in every direction. High school wasn't just books; it was discipline, pressure, friendship, disappointment, and lessons no classroom teaches.</p></div>
+      </details>
+    </article>
+
+    <article class="chapter" data-ch="Chapter Four">
+      <h3>Spiritual Milestones &amp; Challenges</h3>
+      <div class="loc">St. Aloysius Gonzaga · 29 June 2025</div>
+      <p>Baptized Catholic on St. Al's Day — a personal transformation anchoring life in faith. Alongside it: the real challenges of moving schools repeatedly, family complexity, academic pressure, and rebuilding confidence.</p>
+      <details>
+        <summary>Read the full chapter</summary>
+        <div class="more"><p>The lessons that came out of it: growth comes from discomfort, starting again isn't failure, responsibility shapes character, and faith provides strength when everything else feels uncertain.</p></div>
+      </details>
+    </article>
+
+    <article class="chapter" data-ch="Chapter Five">
+      <h3>The Person I Am Becoming</h3>
+      <div class="loc">Present day</div>
+      <p>A Form 3 student preparing for Form 4 and KCSE 2026. Passionate about medicine, drawn to coding and data, a creator of motivational content, a firstborn who leads with responsibility, a baptized Catholic walking in faith.</p>
+    </article>
+
+    <article class="chapter" data-ch="Chapter Six">
+      <h3>Dreams for the Future</h3>
+      <div class="loc">What's next</div>
+      <p>To become a doctor who heals and uplifts, using science for the communities I come from — while building skills in tech and data science, and creating content that inspires. Proof that no matter how many times life moves, you can still rise.</p>
+    </article>
+  </div>
+</section>
+
+<section id="family">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Family Tree</h2></div>
+    <div class="tree">
+      <div class="branch me">
+        <h3>Siblings — Mother's Side</h3>
+        <ul>
+          <li class="self">Oliver Tambo (me)</li>
+          <li>Ashley Mary</li>
+          <li>Asha Akinyi</li>
+          <li>Brian Otieno</li>
+          <li>Novel Austine</li>
+        </ul>
+      </div>
+      <div class="branch">
+        <h3>Father's Side</h3>
+        <ul>
+          <li>Jared Odhiambo Adhinga<span class="tag">Father</span></li>
+          <li>Joseph &amp; Mary<span class="tag">Grandparents</span></li>
+        </ul>
+      </div>
+      <div class="branch">
+        <h3>Mother's Side</h3>
+        <ul>
+          <li>Caroline Adhiambo<span class="tag">Mother</span></li>
+          <li>To be added<span class="tag">Grandparents</span></li>
+        </ul>
+      </div>
+      <div class="branch" style="grid-column:1/-1;">
+        <h3>Half-siblings — Father &amp; Mildred Adhiambo</h3>
+        <ul>
+          <li>Sheryl Mercy</li>
+          <li>Valary Blessing</li>
+          <li>Griffin Morgan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="goals">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Goals &amp; Progress</h2></div>
+    <p class="sec-kicker">Tick things off as you go — your progress is saved automatically.</p>
+    <div class="goal-groups" id="goal-groups"></div>
+  </div>
+</section>
+
+<section id="journal">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Journal</h2></div>
+    <p class="sec-kicker">Weekly reflections, thoughts, and content ideas — private to you, saved as you write.</p>
+    <form class="journal-form" id="journal-form">
+      <input type="text" id="entry-title" placeholder="Title (e.g. Week 3 reflection, video script idea...)" required>
+      <textarea id="entry-body" placeholder="Write freely..." required></textarea>
+      <button type="submit">Save entry</button>
+      <span id="journal-status"></span>
+    </form>
+    <div id="entries"></div>
+    <p id="empty-journal">No entries yet — your first reflection starts here.</p>
+  </div>
+</section>
+
+<section id="vision">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Vision Board</h2></div>
+    <div class="vision-grid">
+      <div class="vision-card"><div class="ic">🏥</div><h3>As a Doctor</h3><p>White coat, hospital corridors, hope for patients — serving both Nairobi hospitals and rural Homa Bay health centers.</p></div>
+      <div class="vision-card"><div class="ic">💻</div><h3>As a Tech Innovator</h3><p>Coding solutions that make life better, using data to solve medical challenges, bridging the digital divide.</p></div>
+      <div class="vision-card"><div class="ic">🎥</div><h3>As a Content Creator</h3><p>Inspiring millions through my story — proof to young people that they too can rise, wherever they start.</p></div>
+      <div class="vision-card"><div class="ic">👨‍👩‍👧‍👦</div><h3>As a Family Leader</h3><p>Supporting my siblings through school, lifting my parents, proof that one person's success can transform a family.</p></div>
+      <div class="vision-card"><div class="ic">🌍</div><h3>As a Change-Maker</h3><p>Not just escaping struggle — going back to help others escape it too. Building opportunity and proving your start isn't your ending.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mantras">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">06</span><h2>Motivational Mantras</h2></div>
+    <div class="mantras">
+      <div class="mantra">My journey is <span>unique.</span> My rise is unstoppable.</div>
+      <div class="mantra">I am becoming the <span>best version</span> of myself.</div>
+      <div class="mantra">God kept me alive for a <span>purpose.</span></div>
+      <div class="mantra">I will overcome <span>every challenge</span> in my path.</div>
+      <div class="mantra">Education is my weapon. <span>Faith</span> is my shield. Hard work is my path.</div>
+      <div class="mantra">From <span>Kawabwai</span> to the world — I carry my roots with pride.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Built to grow — add new chapters, trackers, and entries as the story continues.<br>
+  <strong>Oliver Tambo Odhiambo</strong> · St. Aloysius Gonzaga Secondary School
+</footer>
+
+<script>
+(function(){
+  // ---------- GOALS TRACKER ----------
+  const GOALS = {
+    academic: { label: "Academic", items: [
+      "Score high grades in Form 3 & 4",
+      "Prepare strongly for KCSE 2026",
+      "Excel in Biology, Chemistry, Physics, Maths",
+      "Qualify for medical school"
+    ]},
+    career: { label: "Career", items: [
+      "Study Medicine after high school",
+      "Become a skilled, compassionate doctor",
+      "Serve rural and urban communities",
+      "Make healthcare accessible"
+    ]},
+    tech: { label: "Technology", items: [
+      "Master coding and programming",
+      "Explore data science and analytics",
+      "Build digital solutions that solve real problems",
+      "Bridge medicine and technology"
+    ]},
+    content: { label: "Content Creation", items: [
+      "Create motivational videos",
+      "Share my story to encourage others",
+      "Build a YouTube/TikTok presence",
+      "Use storytelling to uplift young people"
+    ]},
+    financial: { label: "Financial", items: [
+      "Achieve financial independence",
+      "Support my family",
+      "Create opportunities for my siblings",
+      "Give back to my community"
+    ]}
+  };
+
+  const goalWrap = document.getElementById('goal-groups');
+  let goalState = {};
+
+  function renderGoals(){
+    goalWrap.innerHTML = '';
+    Object.entries(GOALS).forEach(([key, group]) => {
+      const card = document.createElement('div');
+      card.className = 'goal-card';
+      const doneCount = group.items.filter((_, i) => goalState[key+'-'+i]).length;
+      const pct = Math.round((doneCount / group.items.length) * 100);
+      card.innerHTML = `
+        <h3>${group.label}</h3>
+        <div class="goal-progress-label">${doneCount} / ${group.items.length} complete</div>
+        <div class="bar"><div class="bar-fill" style="width:${pct}%"></div></div>
+      `;
+      group.items.forEach((item, i) => {
+        const id = key + '-' + i;
+        const label = document.createElement('label');
+        label.className = goalState[id] ? 'done' : '';
+        label.innerHTML = `<input type="checkbox" data-id="${id}" ${goalState[id] ? 'checked' : ''}><span>${item}</span>`;
+        card.appendChild(label);
+      });
+      goalWrap.appendChild(card);
+    });
+    goalWrap.querySelectorAll('input[type=checkbox]').forEach(cb => {
+      cb.addEventListener('change', async (e) => {
+        const id = e.target.dataset.id;
+        goalState[id] = e.target.checked;
+        renderGoals();
+        try { await window.storage.set('goals-progress', JSON.stringify(goalState)); }
+        catch(err){ console.error('Could not save goal progress', err); }
+      });
+    });
+  }
+
+  async function loadGoals(){
+    try {
+      const res = await window.storage.get('goals-progress');
+      goalState = res ? JSON.parse(res.value) : {};
+    } catch(err) { goalState = {}; }
+    renderGoals();
+  }
+
+  // ---------- JOURNAL ----------
+  const form = document.getElementById('journal-form');
+  const entriesEl = document.getElementById('entries');
+  const emptyEl = document.getElementById('empty-journal');
+  const statusEl = document.getElementById('journal-status');
+  let entries = [];
+
+  function renderEntries(){
+    entriesEl.innerHTML = '';
+    emptyEl.style.display = entries.length ? 'none' : 'block';
+    entries.slice().reverse().forEach(entry => {
+      const div = document.createElement('div');
+      div.className = 'entry';
+      const date = new Date(entry.ts).toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric'});
+      div.innerHTML = `
+        <div class="date">${date}</div>
+        <h4>${escapeHtml(entry.title)}</h4>
+        <p>${escapeHtml(entry.body)}</p>
+        <button data-id="${entry.ts}">Delete</button>
+      `;
+      entriesEl.appendChild(div);
+    });
+    entriesEl.querySelectorAll('button[data-id]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        entries = entries.filter(e => String(e.ts) !== btn.dataset.id);
+        renderEntries();
+        try { await window.storage.set('journal-entries', JSON.stringify(entries)); }
+        catch(err){ console.error('Could not delete entry', err); }
+      });
+    });
+  }
+
+  function escapeHtml(str){
+    const d = document.createElement('div');
+    d.textContent = str;
+    return d.innerHTML;
+  }
+
+  async function loadEntries(){
+    try {
+      const res = await window.storage.get('journal-entries');
+      entries = res ? JSON.parse(res.value) : [];
+    } catch(err) { entries = []; }
+    renderEntries();
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const title = document.getElementById('entry-title').value.trim();
+    const body = document.getElementById('entry-body').value.trim();
+    if(!title || !body) return;
+    entries.push({ title, body, ts: Date.now() });
+    renderEntries();
+    form.reset();
+    statusEl.textContent = 'Saving...';
+    try {
+      const result = await window.storage.set('journal-entries', JSON.stringify(entries));
+      statusEl.textContent = result ? 'Saved.' : 'Could not save.';
+    } catch(err){
+      console.error(err);
+      statusEl.textContent = 'Could not save (storage unavailable).';
+    }
+    setTimeout(() => statusEl.textContent = '', 2500);
+  });
+
+  loadGoals();
+  loadEntries();
+})();
+</script>
+
+</body>
+</html>
